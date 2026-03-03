@@ -1,0 +1,16 @@
+venv/
+# Virtual Environment
+
+
+# Python cache files
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+
+.DS_Store
+
+.vscode/
+
+.ipynb_checkpoints/
